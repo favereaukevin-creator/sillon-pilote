@@ -1,1 +1,0 @@
-import{Et as e,v as t}from"./capaciteEmprunt-wDCPHr9e.js";import{tt as n}from"./index-tf3NOaIs.js";var r=e();function i({cles:e}){return n(),e.some(e=>t(e)!=null)?null:(0,r.jsxs)(`div`,{className:`bandeau-exemple noprint`,role:`status`,children:[(0,r.jsx)(`b`,{children:`Exemple`}),` : modifiez les valeurs pour votre client.`]})}export{i as t};
