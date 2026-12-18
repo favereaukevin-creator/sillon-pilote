@@ -1,0 +1,1 @@
+import{To as e,fa as t,ia as n}from"./index-D9UWrTVE.js";var r=e();function i({cles:e}){return n(),e.some(e=>t(e)!=null)?null:r.jsxs(`div`,{className:`bandeau-exemple noprint`,role:`status`,children:[r.jsx(`b`,{children:`Exemple`}),` : modifiez les valeurs pour votre client.`]})}export{i as t};
