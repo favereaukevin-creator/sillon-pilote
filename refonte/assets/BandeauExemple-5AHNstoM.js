@@ -1,1 +1,0 @@
-import{Eo as e,pa as t,xa as n}from"./index-DzHoZgW8.js";var r=e();function i({cles:e}){return t(),e.some(e=>n(e)!=null)?null:r.jsxs(`div`,{className:`bandeau-exemple noprint`,role:`status`,children:[r.jsx(`b`,{children:`Exemple`}),` : modifiez les valeurs pour votre client.`]})}export{i as t};
