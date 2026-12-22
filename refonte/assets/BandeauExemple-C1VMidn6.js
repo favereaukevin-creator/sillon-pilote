@@ -1,1 +1,0 @@
-import{Ca as e,Oo as t,ha as n}from"./index-BWS-_QDV.js";var r=t();function i({cles:t}){return n(),t.some(t=>e(t)!=null)?null:r.jsxs(`div`,{className:`bandeau-exemple noprint`,role:`status`,children:[r.jsx(`b`,{children:`Exemple`}),` : modifiez les valeurs pour votre client.`]})}export{i as t};
