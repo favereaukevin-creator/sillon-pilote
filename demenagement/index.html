@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Sillon a changé d’adresse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-fermee="0">
+<main>
+  <h1>Sillon a changé d’adresse</h1>
+  <p>Il est maintenant réservé au groupe. Tes clients sont enregistrés dans ce navigateur : emporte-les avant d’ouvrir la nouvelle adresse.</p>
+  <div class="carte">
+    <h2>1. Emporter mes clients</h2>
+    <p id="aucun" hidden>Aucun client enregistré à cette adresse dans ce navigateur. Si tu en avais, ouvre cette page avec le navigateur que tu utilisais.</p>
+    <div class="boutons" id="sources"></div>
+    <p class="doux">Le fichier contient des données clients. Garde-le pour toi, puis supprime-le une fois tes clients repris. Rien n’est effacé ici.</p>
+    <p role="status" id="message"></p>
+  </div>
+  <div class="carte">
+    <h2>2. Ouvrir ton invitation</h2>
+    <p>Utilise le lien personnel que tu as reçu. Il te connecte sur cet ordinateur.</p>
+  </div>
+  <div class="carte">
+    <h2>3. Reprendre mes clients</h2>
+    <p>Sur la nouvelle adresse, choisis le fichier enregistré à l’étape 1.</p>
+    <a class="bouton" href="https://sillon-groupe.sillon-patrimoine.workers.dev/acces/reprendre.html">Reprendre mes clients</a>
+    <p class="doux apres">Ensuite, travaille seulement sur la nouvelle adresse : ce que tu saisis à l’ancienne n’y arrive plus.</p>
+  </div>
+</main>
+<script src="transfert.js"></script>
+<script src="demenager.js"></script>
+</body>
+</html>
